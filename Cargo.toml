@@ -1,0 +1,31 @@
+[package]
+name = "rust_rpa_pipeline"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Асинхронный рантайм и обработка ошибок
+tokio = { version = "1.44", features = ["full"] }
+anyhow = "1.0"
+
+# 1. Веб-автоматизация (Headless Chrome)
+headless_chrome = "1.0.21"
+
+# 2. Десктоп-уведомления и GUI (Linux)
+notify-rust = "4.11"
+
+# 3. Работа с документами и сериализация (CSV + JSON)
+csv = "1.3"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0"
+
+# 4. Мониторинг системы и POSIX API (Linux)
+sysinfo = "0.40.5"
+nix = { version = "0.32.0", features = ["process"] }
+
+# 5. Локальный ИИ на чистом Rust (Candle + Qwen2.5 GGUF)
+candle-core = "0.11.1"
+candle-nn = "0.11.1"
+candle-transformers = "0.11.1"
+hf-hub = "0.4"
+tokenizers = "0.23.1"

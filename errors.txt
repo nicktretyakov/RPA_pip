@@ -1,0 +1,7 @@
+   Compiling rust_rpa_pipeline v0.1.0 (/mnt/samsung/RUST/rust_rpa_pipeline)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2.26s
+     Running `target/debug/rust_rpa_pipeline`
+Error: Не удалось запустить Chrome/Chromium
+
+Caused by:
+    Could not auto detect a chrome executable
